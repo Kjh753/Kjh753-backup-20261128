@@ -138,12 +138,6 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 </thead>
 <tbody>
 <tr>
-<td><sub>12.02</sub></td>
-<td><sub>전국 대학(원)생 빅데이터 분석 경진대회 장려상</sub></td>
-<td><sub>국립한밭대학교 빅데이터AI센터장상</sub></td>
-<td><sub>국립한밭대학교</sub></td>
-</tr>
-<tr>
 <td><sub>11.20</sub></td>
 <td><sub>데이터분석 준전문가(ADsP) 취득</sub></td>
 <td><sub>한국데이터산업진흥원</sub></td>
