@@ -114,7 +114,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 #### Awards
 
 - `12.02` **전국 대학(원)생 빅데이터 분석 경진대회 장려상** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1028_1117_BigData "활동 소개 및 자료")  
-  <sub>국립한밭대학교 빅데이터AI센터장상 · 수상 예정</sub>
+  <sub>국립한밭대학교 빅데이터AI센터장상</sub>
 
 #### Certifications
 
@@ -139,7 +139,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 <tbody>
 <tr>
 <td><sub>12.02</sub></td>
-<td><sub>전국 대학(원)생 빅데이터 분석 경진대회 장려상(수상 예정)</sub></td>
+<td><sub>전국 대학(원)생 빅데이터 분석 경진대회 장려상</sub></td>
 <td><sub>국립한밭대학교 빅데이터AI센터장상</sub></td>
 <td><sub>국립한밭대학교</sub></td>
 </tr>
