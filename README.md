@@ -74,7 +74,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 
 ### 2026
 
-- `11.19 – 11.20` **한국통신학회 추계종합학술발표회(예정)** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1119_1120_KICS "활동 소개 및 자료")  
+- `11.19 – 11.20` **한국통신학회 추계종합학술발표회** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1119_1120_KICS "활동 소개 및 자료")  
   <sub>강원도 홍천 소노캄 비발디파크</sub>
 
   > Q-learning 기반 선택적 정상 기준선 갱신을 통한 금속 산업 전력 이상탐지
@@ -84,6 +84,11 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-briefcase-business-white.svg"><img src="assets/icon-briefcase-business-light.svg" width="20" height="20" alt=""></picture> **Experience & Activities**
 
 ### 2026
+
+- `10.28 – 11.17` **전국 대학(원)생 빅데이터 분석 경진대회** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1028_1117_BigData "활동 소개 및 자료")  
+  <sub>국립한밭대학교</sub>
+
+  > 주거화재 데이터 분석 기반 건물 유형 점수표 및 유성구 예방점검 지원 정책 제안
 
 - `09.04 – 09.06` **국제로봇올림피아드(IRO) 진행요원** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/0904_0906_IRO "활동 소개 및 자료")  
   <sub>KAIST</sub>
@@ -102,6 +107,22 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 
 <br>
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-trophy-white.svg"><img src="assets/icon-trophy-light.svg" width="20" height="20" alt=""></picture> **Awards & Certifications**
+
+### 2026
+
+#### Awards
+
+- `12.02` **전국 대학(원)생 빅데이터 분석 경진대회 장려상** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1028_1117_BigData "활동 소개 및 자료")  
+  <sub>국립한밭대학교 빅데이터AI센터장상 · 수상 예정</sub>
+
+#### Certifications
+
+- `11.22` **데이터분석 준전문가(ADsP)**  
+  <sub>한국데이터산업진흥원</sub>
+
+<br>
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-list-white.svg"><img src="assets/icon-list-light.svg" width="20" height="20" alt=""></picture> **Activity Overview**
 
 ### 2026
@@ -117,10 +138,28 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 </thead>
 <tbody>
 <tr>
+<td><sub>12.02</sub></td>
+<td><sub>전국 대학(원)생 빅데이터 분석 경진대회 장려상(수상 예정)</sub></td>
+<td><sub>국립한밭대학교 빅데이터AI센터장상</sub></td>
+<td><sub>국립한밭대학교</sub></td>
+</tr>
+<tr>
+<td><sub>11.22</sub></td>
+<td><sub>데이터분석 준전문가(ADsP) 취득</sub></td>
+<td><sub>한국데이터산업진흥원</sub></td>
+<td><sub>—</sub></td>
+</tr>
+<tr>
 <td><sub>11.19–11.20</sub></td>
-<td><sub>한국통신학회 추계종합학술발표회(예정)</sub></td>
+<td><sub>한국통신학회 추계종합학술발표회</sub></td>
 <td><sub>Q-learning 기반 금속 산업 전력 이상탐지 연구</sub></td>
 <td><sub>강원도 홍천 소노캄 비발디파크</sub></td>
+</tr>
+<tr>
+<td><sub>10.28–11.17</sub></td>
+<td><sub>전국 대학(원)생 빅데이터 분석 경진대회</sub></td>
+<td><sub>주거화재 데이터 분석·건물 유형 점수표·예방점검 지원 정책 제안</sub></td>
+<td><sub>국립한밭대학교</sub></td>
 </tr>
 <tr>
 <td><sub>09.04–09.06</sub></td>

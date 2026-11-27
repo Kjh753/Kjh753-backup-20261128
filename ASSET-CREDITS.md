@@ -37,7 +37,7 @@ Supplied by the user. Original transparent PNG embedded without recoloring or re
 
 ## Lucide section icons
 
-Source: https://github.com/lucide-icons/lucide . Six original icon paths; display stroke adjusted to neutral gray and 1.8.
+Source: https://github.com/lucide-icons/lucide . Seven icon designs, including trophy; display stroke adjusted to theme colors and 1.8.
 
 ISC License
 
