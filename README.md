@@ -118,7 +118,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 
 #### Certifications
 
-- `11.22` **데이터분석 준전문가(ADsP)**  
+- `11.20` **데이터분석 준전문가(ADsP)**  
   <sub>한국데이터산업진흥원</sub>
 
 <br>
@@ -144,7 +144,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 <td><sub>국립한밭대학교</sub></td>
 </tr>
 <tr>
-<td><sub>11.22</sub></td>
+<td><sub>11.20</sub></td>
 <td><sub>데이터분석 준전문가(ADsP) 취득</sub></td>
 <td><sub>한국데이터산업진흥원</sub></td>
 <td><sub>—</sub></td>
