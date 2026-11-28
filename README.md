@@ -16,7 +16,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 <h2>🎓 Profile</h2>
 <h3>• Hanbat National University</h3>
 <div>&emsp;Computer Engineering · 2nd-year Undergraduate</div>
-<div><br>&emsp;<strong>🔎 Explore my research &amp; activities</strong><br>&emsp;<a href="https://github.com/Kjh753/Portfolio"><img src="assets/repository.svg" width="104" height="24" alt="Repository — 활동 기록 저장소"></a></div>
+<div><br>&emsp;<strong>🔎 Explore my research &amp; activities</strong><br>&emsp;<a href="https://github.com/Kjh753/Portfolio"><img src="assets/repository.svg" width="104" height="24" alt="Repository — 활동 기록 저장소"></a> <a href="http://127.0.0.1:4321/" title="ABC 16기 테크노트 — 로컬 개발 서버 실행 시 열람"><img src="assets/tech-notes.svg" width="112" height="24" alt="Astro — Tech Notes"></a></div>
 <div><br></div>
 </td>
 <td rowspan="2" width="4000" valign="middle">
@@ -85,6 +85,11 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 
 ### 2026
 
+- `2026.11.25 – 2027.01.19` **ABC 프로젝트 멘토링 16기 — 연구·R/D 과정** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1125_0119_ABC "활동 소개 및 자료")  
+  <sub>ABC BOOTCAMP</sub>
+
+  > 연구·R/D 분야 일경험프로젝트 참여 및 주차별 테크노트 작성
+
 - `10.28 – 11.17` **전국 대학(원)생 빅데이터 분석 경진대회** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1028_1117_BigData "활동 소개 및 자료")  
   <sub>국립한밭대학교</sub>
 
@@ -137,6 +142,12 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><sub>11.25–2027.01.19</sub></td>
+<td><sub>ABC 프로젝트 멘토링 16기 — 연구·R/D 과정</sub></td>
+<td><sub>일경험프로젝트 참여·주차별 테크노트 작성</sub></td>
+<td><sub>—</sub></td>
+</tr>
 <tr>
 <td><sub>11.20</sub></td>
 <td><sub>데이터분석 준전문가(ADsP) 취득</sub></td>

@@ -86,3 +86,7 @@ SOFTWARE.
 ## Welcome banner
 
 Original static SVG layout created for this portfolio. Desktop and mobile variants.
+
+## Astro Tech Notes badge
+
+Astro logo: https://github.com/simple-icons/simple-icons/blob/develop/icons/astro.svg (Simple Icons, CC0). The Astro mark remains the property of its owner. Local badge layout matches the Repository badge.
