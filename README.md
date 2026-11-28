@@ -16,7 +16,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 <h2>🎓 Profile</h2>
 <h3>• Hanbat National University</h3>
 <div>&emsp;Computer Engineering · 2nd-year Undergraduate</div>
-<div><br>&emsp;<strong>🔎 Explore my research &amp; activities</strong><br>&emsp;<a href="https://github.com/Kjh753/Portfolio"><img src="assets/repository.svg" width="104" height="24" alt="Repository — 활동 기록 저장소"></a> <a href="http://127.0.0.1:4321/" title="ABC 16기 테크노트 — 로컬 개발 서버 실행 시 열람"><img src="assets/tech-notes.svg" width="112" height="24" alt="Astro"></a></div>
+<div><br>&emsp;<strong>🔎 Explore my research &amp; activities</strong><br>&emsp;<a href="https://github.com/Kjh753/Portfolio"><img src="assets/repository.svg" width="104" height="24" alt="Repository — 활동 기록 저장소"></a> <a href="https://abc16-technote.joo060613.workers.dev/" title="ABC 16기 테크노트"><img src="assets/tech-notes.svg" width="112" height="24" alt="Astro"></a></div>
 <div><br></div>
 </td>
 <td rowspan="2" width="4000" valign="middle">
