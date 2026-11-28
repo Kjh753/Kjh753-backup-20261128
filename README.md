@@ -88,7 +88,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 - `2026.11.25 – 2027.01.19` **ABC 프로젝트 멘토링 16기 — 연구·R/D 과정** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1125_0119_ABC "활동 소개 및 자료")  
   <sub>ABC BOOTCAMP</sub>
 
-  > 연구·R/D 분야 일경험프로젝트 참여 및 주차별 테크노트 작성
+  > 데이터 연계형 미세먼지 측정망 진단 및 지자체 대응 지원 AI 시스템 개발
 
 - `10.28 – 11.17` **전국 대학(원)생 빅데이터 분석 경진대회** [📄](https://github.com/Kjh753/Portfolio/tree/main/2026/1028_1117_BigData "활동 소개 및 자료")  
   <sub>국립한밭대학교</sub>
@@ -145,7 +145,7 @@ My goal is to bridge **AI research and real-world applications** through data-dr
 <tr>
 <td><sub>11.25–2027.01.19</sub></td>
 <td><sub>ABC 프로젝트 멘토링 16기 — 연구·R/D 과정</sub></td>
-<td><sub>일경험프로젝트 참여·주차별 테크노트 작성</sub></td>
+<td><sub>데이터 연계형 미세먼지 측정망 진단 및 지자체 대응 지원 AI 시스템 개발</sub></td>
 <td><sub>—</sub></td>
 </tr>
 <tr>
